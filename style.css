@@ -26,7 +26,13 @@ body {
 
 .header h1 {
   margin: 0;
+}
 
+/* Menüüriba */
+.menu {
+  background-color: #34495e;
+  padding: 10px 20px;
+}
 
 .menu ul {
   list-style-type: none;

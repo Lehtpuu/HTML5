@@ -1,0 +1,78 @@
+/* Üldine lehe taust ja font */
+body {
+  background-color: #eef2f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Peamine raam, mis hoiab lehte keskel */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Päis (sinu nimi) */
+.header {
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* Menüüriba */
+.menu {
+  background-color: #34495e;
+  padding: 10px 20px;
+}
+
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #3498db;
+}
+
+/* Sisuosa */
+.content {
+  padding: 25px;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.content h2 {
+  color: #2c3e50;
+}
+
+.content img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+/* Jalus */
+.footer {
+  background-color: #2c3e50;
+  color: #bdc3c7;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
